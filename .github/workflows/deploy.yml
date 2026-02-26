@@ -21,9 +21,7 @@ jobs:
         key: ${{ secrets.SSH_KEY }}
         port: ${{ secrets.SSH_PORT }}
         script: |
-          cd /var/www/nama_folder_proyek
-          git pull origin main
+          cd /var/www/Deploy_Dinamic_2405038
           composer install --no-dev
           php artisan migrate --force
           php artisan optimize
-          
